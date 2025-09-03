@@ -15,7 +15,7 @@ macro_rules! impl_into_io_error {
 /// Convert different `BuilderError`s.
 /// Impl `From<XBuilderError>` for `YBuilderError`.
 #[macro_export]
-macro_rules! impl_from_buidler_error_for_another {
+macro_rules! impl_from_builder_error_for_another {
     ($x:ty ,$y:ty) => {
         impl From<$x> for $y {
             #[inline]
